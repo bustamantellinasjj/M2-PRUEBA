@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREED RETURN | JJBLL99</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Afacad:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="header">
+
+    <!-- Logo / nombre del festival -->
+    <div class="logo">
+      <span class="logo-fusion">RETURN</span>
+      <span class="logo-gourmet">CREED</span>
+      <span class="logo-sub">TOUR | 2027</span>
+    </div>
+
+    <!-- Menú de navegación desktop -->
+    <nav class="menu">
+        <ul>
+            <a href="#events">EVENTS</a>
+            <a href="#about">ABOUT</a>
+            <a href="#band">BAND</a>
+            <a href="#music">MUSIC</a>
+            <a href="#media">MEDIA</a>
+            <a href="#contact">CONTACT</a>
+        <ul>
+    </nav>
+
+    <!-- Ícono hamburguesa para móvil (solo CSS, sin JS) -->
+    <label class="hamburguesa" for="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+
+    <!-- Menú móvil: se muestra cuando el checkbox está activo -->
+    <nav class="menu-movil">
+      <a href="#inicio">Inicio</a>
+      <a href="#horarios">Catas</a>
+      <a href="#chefs">Chefs</a>
+      <a href="#sobre">Salería</a>
+      <a href="#multimedia">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+  </header>
+
+  <!-- |||||||||||||||||||||||||||||||||||||||||||||||||
+       MAIN: Contenedor principal de todas las secciones
+       ||||||||||||||||||||||||||||||||||||||||||||||||| -->
+  <main>
+
+    <!-- ----------------------------------------------------------
+         SECCIÓN PRINCIPAL (Hero): Impacto visual + llamado a acción
+         ---------------------------------------------------------- -->
+    <section id="inicio" class="hero">
+      <div class="hero-contenido">
+        <p class="hero-etiqueta">11 · 12 · 13 OF OCTOBER · 2027</p>
+        <h1 class="hero-titulo">ROCK THE NIGHT | UPCOMING TOUR</h1>
+        <p class="hero-subtitulo">RETURN TOUR | MAGICAL NIGHTS TO REMEMBER</p>
+        <a href="#horarios" class="boton">VIER ALL EVENTS</a>
+      </div>
+    </section>
+
+
+    <!-- |||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+         SECCIÓN DE HORARIOS: Tabla de catas y chefs (PUNTO EXTRA)
+         ||||||||||||||||||||||||||||||||||||||||||||||||||||||||| -->
+    <section id="horarios" class="seccion fondo-oscuro">
+      <h2 class="titulo-seccion claro">EVENT DATES</h2>
+      <p class="subtitulo-seccion claro">UPCOMING EVENTS — SELECT YOUR EVENT</p>
+
+      <!-- Tabla HTML estructurada con thead, tbody, tr, th, td -->
+      <div class="tabla-contenedor">
+        <table class="tabla-horarios">
+          <thead>
+            <tr>
+              <th>DAY</th>
+              <th>HOUR</th>
+              <th>CITY</th>
+              <th>PLACE</th>
+              
+              <th>TICKETS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>11 OCT</td>
+              <td>19:00</td>
+              <td>BARRANQUILLA</td>
+              <td>PUERTA DE ORO</td>
+              <td><a href="#contacto" class="boton-tabla">BUY</a></td>
+            </tr>
+            <tr>
+              <td>12 OCT</td>
+              <td>19:00</td>
+              <td>MEDELLIN</td>
+              <td>ATANASIO GIRARDOT</td>
+              <td><a href="#contacto" class="boton-tabla">BUY</a></td>
+            </tr>
+            <tr>
+              <td>13 OCT</td>
+              <td>19:00</td>
+              <td>BOGOTA</td>
+              <td>MOVISTAR ARENA</td>
+              <td><a href="#contacto" class="boton-tabla">BUY</a></td>
+            </tr>
+            
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+<!--THE BAND -->
+    <section id="chefs" class="seccion">
+      <h2 class="titulo-seccion">THE BAND</h2>
+      <p class="subtitulo-seccion">An iconic alternative rock band known for
+         their powerful sound, emotional lyrics, and energetic performances.</p>
+
+    
+      <div class="grid-chefs">
+
+        <article class="card-band">
+          <img src="photos/Scott_Stapp.jpg" alt="Scott Stapp" class="foto-chef">
+          <h3 class="nombre-chef">Scott Stapp</h3>
+          <p class="especialidad">VOICE</p>
+          <p class="bio-chef">Recognized for his powerful and emotional vocals,
+             transforming lyrics into intense and unforgettable musical experiences.
+              Known for his distinctive tone and passionate stage presence.</p>
+        </article>
+
+        <article class="card-band">
+          <img src="photos/Brian_Marshall.jpg" alt="Brian Marshall" class="foto-chef">
+          <h3 class="nombre-chef">Brian Marshall</h3>
+          <p class="especialidad">MEMBER | BASS</p>
+          <p class="bio-chef">Known for delivering solid and rhythmic 
+            bass lines that provide depth and strength to the band’s 
+            musical foundation.</p>
+        </article>
+
+        <article class="card-band">
+          <img src="photos/Mark_Tremonti.jpg" alt="Mark Tremonti" class="foto-chef">
+          <h3 class="nombre-chef">Mark Tremonti</h3>
+          <p class="especialidad">MEMBER | GUITAR</p>
+          <p class="bio-chef">Renowned for crafting powerful riffs and melodic 
+            solos that define the band’s signature sound. Widely respected as one 
+            of the most influential modern rock guitarists.</p>
+        </article>
+
+        <article class="card-band">
+          <img src="photos/Scott_Phillips.jpg" alt="Scott Phillips" class="foto-chef">
+          <h3 class="nombre-chef">Scott Phillips</h3>
+          <p class="especialidad">MEMBER | DRUMPS</p>
+          <p class="bio-chef">Recognized for his energetic drumming style, driving 
+            the rhythm with precision and power that keeps the band’s momentum alive.</p>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+         SECCIÓN SOBRE EL FESTIVAL: Concepto + lista de filosofía
+         |||||||||||||||||||||||||||||||||||||||||||||||||||||||| -->
+    <section id="sobre" class="seccion fondo-crema">
+      <div class="sobre-contenido">
+
+        <!-- Texto de descripción -->
+        <div class="sobre-texto">
+          <h2 class="titulo-seccion">ABOUT THE TOUR</h2>
+          <p>For the first time ever, Creed arrives in Colombia, bringing their legendary alternative rock sound to fans across the country. This historic tour marks the band's debut performances in Colombia, creating an unforgettable experience filled with powerful vocals, iconic guitar riffs, and high-energy live shows.</p>
+          <p>The tour will take place in three major cities: Barranquilla at Puerta de Oro, Medellín at Atanasio Girardot, and Bogotá at Movistar Arena. Each concert promises an intense atmosphere from start to finish, delivering a night of emotion, energy, and the unmistakable sound that has defined generations of rock fans.</p>
+
+
+        <!-- Lista de patrocinadores (REQUISITO OBLIGATORIO - segunda lista) -->
+        <div class="about-sponsors">
+          <h3 class="subtitulo-lista">SPONSORS</h3>
+          <ul class="list-sponsors">
+            <li>LIVE NATION</li>
+            <li>RED BULL</li>
+            <li>LUCKY STRIKE</li>
+            <li>ADIDAS</li>
+            <li>PIONEER DJ</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ||||||||||||||||||||||||||||||||||||||||
+         SECCIÓN MULTIMEDIA: Galería de imágenes
+         Usa CSS Grid para el mosaico
+         ||||||||||||||||||||||||||||||||||||||||||| -->
+    <section id="multimedia" class="seccion fondo-oscuro">
+      <h2 class="titulo-seccion claro">MEDIA GALLERY</h2>
+      <p class="subtitulo-seccion claro">Highlights from legendary shows and powerful live performances</p>
+
+      <!-- Mosaico de imágenes con CSS Grid -->
+      <div class="gallery">
+        <img src="photos/PIC-2.jpg" alt="PIC-1" class="foto-gallery grande">
+        <img src="photos/PIC-1.jpeg" alt="PIC-2" class="foto-gallery">
+        <img src="photos/PIC-6.jpg" alt="PIC-3" class="foto-gallery">
+        <img src="photos/PIC-4.jpg" alt="PIC-4" class="foto-gallery">
+        <img src="photos/PIC-5.jpg" alt="PIC-5" class="foto-gallery">
+        <img src="photos/PIC-3.jpeg" alt="PIC-6" class="foto-gallery grande">
+      </div>
+      <p class="note-gallery">PHOTOS OF GOOGLE</p>
+    </section>
+
+  </main><!-- fin de main -->
+
+
+  <!-- |||||||||||||||||||||||||||||||||||||||||||
+       FOOTER: Contacto, redes sociales y créditos
+       ||||||||||||||||||||||||||||||||||||||||||| -->
+  <footer id="contacto" class="pie">
+
+    <div class="pie-contenido">
+
+      <!-- Columna 1: Logo en el footer -->
+      <div class="pie-columna">
+        <p class="pie-logo">CREED RETURN</p>
+        <p class="pie-desc">First Time in Colombia Tour · Barranquilla · Medellín · Bogotá</p>
+      </div>
+
+      <!-- Columna 2: Contacto -->
+      <div class="pie-columna">
+        <h4 class="pie-titulo">CONTACT</h4>
+        <p>info@creedreturntour.com</p>
+        <p>+57 322 222 2222</p>
+        <p>Calle 40 # 46-223, BARRANQUILLA</p>
+      </div>
+
+      <!-- Columna 3: Redes sociales (lista con enlaces) (REQUISITO OBLIGATORIO) -->
+      <div class="pie-columna">
+        <h4 class="pie-titulo">SOCIAL MEDIA</h4>
+        <ul class="lista-redes">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">YouTube</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Línea de derechos -->
+    <div class="pie-copy">
+      <p>© 2026 CREED RETURN TOUR | ALL RIGHTS RESERVED</p>
+    </div>
+
+  </footer>
+
+</body>
+</html>
